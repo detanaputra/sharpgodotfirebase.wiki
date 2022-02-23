@@ -1,0 +1,16 @@
+# Signin with email and password
+```
+AuthResult result = await FirebaseClient.SigninWithPassword("[USER'S EMAIL]", "[USER'S PASSWORD]");
+if (result.EnsureSuccess())
+{
+    // retrieve user object
+    FirebaseUser user = result.User;
+    // do what you want to do with the user object here
+}
+else
+{
+    GD.Print(result.AuthError.Error.Message);
+}
+
+
+```
