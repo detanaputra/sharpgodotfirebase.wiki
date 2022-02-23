@@ -1,3 +1,5 @@
+Before calling all this API, make sure You already initialize it as described [here](https://github.com/detanaputra/sharpgodotfirebase/wiki/Initialization#initialization)
+
 # Signin with email and password
 ```
 AuthResult result = await FirebaseClient.SigninWithPassword("[USER'S EMAIL]", "[USER'S PASSWORD]");
